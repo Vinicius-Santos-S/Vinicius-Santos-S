@@ -1,5 +1,5 @@
  <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=650&height=70&duration=4000&pause=1000&color=58A6FF&lines=Ol%C3%A1!+%F0%9F%91%8B;Eu+sou+Vinicius+Santos+Silva!;Data+Science+%7C+Data+Analytics" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=650&height=70&duration=4000&pause=1000&color=58A6FF&lines=Hi!;I'm+Vinicius+Santos+Silva!;Data+Science+%7C+Data+Analytics" />
 </h1>
 
 <h3 align="center">Data Science Student | Aspiring Data Analyst</h3>
