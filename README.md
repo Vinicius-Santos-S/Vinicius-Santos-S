@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/vini-santos-silva/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://portfolio-data-analytics-vinicius-s-projects.vercel.app/home">
+  <a href="https://portfolio-data-analytics-vinicius-santos-s-projects.vercel.app/home">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
