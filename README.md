@@ -12,12 +12,12 @@
         A collection of projects focused on data analysis, visualization,
         business intelligence and process automation.
       </p>
-      <a href="https://portfolio-data-analytics-vinicius-s-projects.vercel.app/home">
+      <a href="https://portfolio-data-analytics-vinicius-santos-s-projects.vercel.app/home">
         <img src="https://img.shields.io/badge/Explore_Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
     <td width="42%" align="center">
-      <a href="https://portfolio-data-analytics-vinicius-s-projects.vercel.app/home">
+      <a href="https://portfolio-data-analytics-vinicius-santos-s-projects.vercel.app/home">
         <img src="https://img.shields.io/badge/DATA_ANALYTICS-0D1117?style=for-the-badge&logo=googleanalytics&logoColor=58A6FF" />
       </a>
       <br/><br/>
